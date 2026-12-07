@@ -1,0 +1,11 @@
+{
+  "name": "stremiosub",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-07",
+  "kv_namespaces": [
+    {
+      "binding": "KV",
+      "id": "OVDJE_ZALIJEPI_KV_NAMESPACE_ID"
+    }
+  ]
+}
